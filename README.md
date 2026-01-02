@@ -1,14 +1,15 @@
-\# Guessing Game Project
+# Guessing Game Project
 
 
 
-\## Date \& Time
+## Date \& Time
 
 December 16 , 2025 21:30 IST
 
 
 
-\## Number of Lines of Code
+## Number of Lines of Code
 
 22
+
 
